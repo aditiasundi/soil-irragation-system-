@@ -45,3 +45,7 @@ npm run dev
 - POST /api/ai/recommendation
 - POST /api/irrigation/start
 - POST /api/irrigation/stop
+
+  ## author
+  Aditi C Asundi
+  
